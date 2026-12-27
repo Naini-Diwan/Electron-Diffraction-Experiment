@@ -1,2 +1,2 @@
-# Electron-Diffraction-Experiment
-Electron Diffraction experiment for graphene 
+# Electron Diffraction through graphite film
+The electron diffraction tube illustrates the wave nature of electrons by allowing observation of interference caused by a beam of electrons passing through a polycrystalline graphite target on a fluorescent screen (Debye-Scherrer diffraction). The wavelength of the electrons can be calculated for various anode voltages from the radius of the diffracted rings and the distance between the crystal layers in the graphite. The tube also confirms the de Broglie hypothesis.
